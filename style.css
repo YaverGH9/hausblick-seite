@@ -61,3 +61,9 @@ section .unter{max-width:36em;margin:0 auto 2em;text-align:center;color:var(--mu
 .band h2{margin-bottom:.4em}
 .band p{max-width:40em;margin:.5em auto;text-align:center;color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.merk,.schritte li{transition:transform .25s ease,box-shadow .25s ease}.merk:hover,.schritte li:hover{transform:translateY(-3px)}}
+
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 20px;margin:0 -4px;-webkit-overflow-scrolling:touch}
+.shot{flex:0 0 min(250px,68vw);margin:0;scroll-snap-align:center;text-align:center}
+.shot img{display:block;width:100%;height:auto;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.shot figcaption{margin-top:12px;font-size:14px;line-height:1.4;color:var(--mute)}
+.shot figcaption strong{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
